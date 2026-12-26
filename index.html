@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agtuno</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Set three poker hands. Bring down the monster across the table. Coming to Steam.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agtuno">
+<meta property="og:description" content="Set three poker hands. Bring down the monster across the table. Coming to Steam.">
+<!-- The address is in full here and in og:url: change both if the site moves (T240). -->
+<meta property="og:url" content="https://agtuno.com/">
+<meta property="og:image" content="https://agtuno.com/media/share.jpg">
+<!-- A draft: kept out of search engines until it is announced. -->
+<meta name="robots" content="noindex">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1c1a2c">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Alegreya:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--dusk:#1c1a2c;--deep:#12101d;--blood:#7a1428;--red:#a3182f;--bone:#f1e7cf;--soft:#c9c0b4;--gold:#e0ad4b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--bone);font:18px/1.55 Alegreya,Georgia,serif;overflow-x:clip}
+p{margin:0;text-wrap:balance}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.btn,.soon,.steps{font-family:"Alegreya SC",Georgia,serif;font-weight:700}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 26px;border:2px solid var(--gold);border-radius:4px;background:var(--red);color:var(--bone);font-size:20px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#bb2039}
+:focus-visible{outline:3px solid var(--bone);outline-offset:3px}
+
+.hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:center;isolation:isolate}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#0000 62%,var(--deep)),linear-gradient(90deg,#1c1a2ce0,#1c1a2c66 42%,#0000 62%)}
+.hero .in{width:100%}
+.hero h1{margin:0 0 22px -14px;width:min(480px,82vw)}
+.lead{font-size:clamp(24px,2.7vw,32px);line-height:1.25;max-width:17em}
+.soon{margin:18px 0 28px;font-size:22px;color:var(--gold)}
+
+.film{padding-top:clamp(24px,3vw,40px)}
+.film .in{max-width:1040px}
+.film video{width:100%;aspect-ratio:16/9;border-radius:6px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 28px;margin:22px 0 24px;padding:0;list-style:none;font-size:20px;line-height:1.2}
+.steps li{padding-top:12px;border-top:3px solid #3a3650;color:var(--soft)}
+.steps .on{border-color:var(--gold);color:var(--bone)}
+.film button{min-height:44px;padding:4px 20px;font-size:17px;background:none}
+
+.shade{padding-inline:0;padding-bottom:0;text-align:center;background:radial-gradient(circle at 50% 78%,#d4475a,#a3253c 26%,var(--blood) 52%,#4d0f22)}
+.shade p{font-size:clamp(25px,3.2vw,38px);line-height:1.25;max-width:24em;margin:0 auto clamp(20px,3vw,40px);padding:0 16px}
+.shade img{width:100%;height:max(200px,27vw);object-fit:cover;object-position:50% 100%}
+
+footer{background:var(--deep);color:var(--soft);font-size:16px;padding:32px max(5vw,16px)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+
+@media(max-width:700px){
+  .hero{min-height:0;align-items:end;padding-top:58vw}
+  .hero>img{height:112vw;object-position:67% 0}
+  .hero::after{background:linear-gradient(#0000 38vw,var(--deep) 104vw)}
+  .hero h1{width:min(300px,76vw);margin-left:-8px}
+  .steps{grid-template-columns:1fr 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero band">
+  <img src="media/castle.webp" alt="" width="1920" height="1080" fetchpriority="high">
+  <div class="in">
+    <h1><img src="media/logo.webp" alt="Agtuno" width="900" height="455"></h1>
+    <p class="lead">Set three poker hands. Bring down the monster across the table.</p>
+    <p class="soon">Coming to Steam</p>
+    <a class="btn" href="#film">See how it's played</a>
+  </div>
+</header>
+
+<main>
+<section class="film band" id="film">
+  <div class="in">
+    <video id="clash" src="media/clash.mp4" poster="media/clash.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="A fight: three queens, a full house and a straight flush strike an armoured giant, one after another, until he falls."></video>
+    <ol class="steps" id="steps">
+      <li data-at="0">Set three poker hands</li>
+      <li data-at="2.9">Each faces one of his</li>
+      <li data-at="5.6">Win, and it hits</li>
+      <li data-at="8.9">Win all three, and they hit twice as hard</li>
+    </ol>
+    <button class="btn" id="play" type="button">Play</button>
+  </div>
+</section>
+
+<section class="shade band">
+  <p>Build your deck, gather your relics, and see how far into the night you get.</p>
+  <img src="media/shadows.webp" alt="Five monsters in silhouette against a red glow." width="2000" height="540" loading="lazy">
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 Rods</span>
+    <a href="mailto:supahrods0912@gmail.com">supahrods0912@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+{
+  const film = document.getElementById('clash'), play = document.getElementById('play');
+  const steps = [...document.querySelectorAll('#steps li')];
+  // The caption of the moment on screen lit, the others kept readable.
+  const light = () => {
+    const now = steps.filter((s) => film.currentTime >= +s.dataset.at).pop();
+    for (const s of steps) s.classList.toggle('on', s === now);
+  };
+  const label = () => { play.textContent = film.paused ? 'Play' : 'Pause'; };
+  film.addEventListener('timeupdate', light);
+  film.addEventListener('play', label);
+  film.addEventListener('pause', label);
+  play.addEventListener('click', () => { film.paused ? film.play().catch(label) : film.pause(); });
+  light();
+  // It plays by itself, but for someone who asked their device for less motion.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) film.play().catch(label);
+}
+</script>
+</body>
+</html>
