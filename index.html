@@ -43,7 +43,7 @@ a{color:inherit;text-underline-offset:4px}
 
 .film{padding-top:clamp(24px,3vw,40px)}
 .film .in{max-width:1040px}
-.film video{width:100%;aspect-ratio:16/9;border-radius:6px}
+.film video{width:100%;background:#000;aspect-ratio:16/9;border-radius:6px}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 28px;margin:22px 0 24px;padding:0;list-style:none;font-size:20px;line-height:1.2}
 .steps li{padding-top:12px;border-top:3px solid #3a3650;color:var(--soft)}
 .steps .on{border-color:var(--gold);color:var(--bone)}
@@ -74,11 +74,18 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-betwee
     <h1><img src="media/logo.webp" alt="Agtuno" width="900" height="455"></h1>
     <p class="lead">Set three poker hands. Bring down the monster across the table.</p>
     <p class="soon">Coming to Steam</p>
-    <a class="btn" href="#film">See how it's played</a>
+    <a class="btn" href="#trailer">Watch the trailer</a>
   </div>
 </header>
 
 <main>
+<section class="film band" id="trailer">
+  <div class="in">
+    <!-- Sound in it, so it waits for a press; nothing of its 10 MB loads before. -->
+    <video src="media/trailer.mp4" poster="media/trailer.webp" width="1920" height="1080" controls playsinline preload="none" aria-label="The trailer, 41 seconds: poker hands strike down a row of monsters, a map draws itself, a shop and a slot machine pay out, and a shadow waits in a throne room."></video>
+  </div>
+</section>
+
 <section class="film band" id="film">
   <div class="in">
     <video id="clash" src="media/clash.mp4" poster="media/clash.webp" width="1280" height="720" muted loop playsinline preload="metadata" aria-label="A fight: three queens, a full house and a straight flush strike an armoured giant, one after another, until he falls."></video>
