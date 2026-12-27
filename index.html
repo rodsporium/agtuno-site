@@ -49,6 +49,12 @@ a{color:inherit;text-underline-offset:4px}
 .shade p{font-size:clamp(25px,3.2vw,38px);line-height:1.25;max-width:24em;margin:0 auto clamp(20px,3vw,40px);padding:0 16px}
 .shade img{width:100%;height:max(200px,27vw);object-fit:cover;object-position:50% 100%}
 
+/* The developer's story (T241 D9): their words, change them only with them. */
+.story .in{max-width:680px}
+.story h2{margin:0 0 14px;font:700 26px/1.2 "Alegreya SC",Georgia,serif;color:var(--gold)}
+.story p{font-size:20px;text-wrap:pretty}
+.story p+p{margin-top:14px;color:var(--soft)}
+
 footer{background:var(--deep);color:var(--soft);font-size:16px;padding:32px max(5vw,16px)}
 footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
 
@@ -84,6 +90,14 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-betwee
 <section class="shade band">
   <p>Build your deck, gather your relics, and see how far into the night you get.</p>
   <img src="media/shadows.webp" alt="Five monsters in silhouette against a red glow." width="2000" height="540" loading="lazy">
+</section>
+
+<section class="story band">
+  <div class="in">
+    <h2>Who made this</h2>
+    <p>I made Agtuno on my own. I don't come from the game industry: I work in corporate IT. But I've loved games since I was a kid, and once the right tools were within reach, I had my chance to try. This is my own take on the kind of games I love. I hope you enjoy it.</p>
+    <p>— Rods</p>
+  </div>
 </section>
 </main>
 
