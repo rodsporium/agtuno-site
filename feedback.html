@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agtuno: tell me what you think</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Four short questions about Agtuno, and a place for the game's log.">
+<!-- The game's Send feedback opens this page (T249), as /feedback?version=...:
+     the form keeps the version. Its address is data/build_data.lua's. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1c1a2c">
+<link rel="icon" href="media/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700&family=Alegreya:wght@400;700&display=swap">
+<style>
+/* The colours, the type and the foot are index.html's. */
+:root{color-scheme:dark;--deep:#12101d;--line:#3a3350;--bone:#f1e7cf;--soft:#c9c0b4;--gold:#e0ad4b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--bone);font:18px/1.55 Alegreya,Georgia,serif;overflow-x:clip}
+p,h1,h2,dl,dd{margin:0}
+img{display:block;height:auto}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--bone);outline-offset:3px}
+.in{max-width:680px;margin:auto;padding-inline:max(16px,2vw)}
+header{padding-top:28px}
+header a{display:inline-block}
+h1,h2,dt{font-family:"Alegreya SC",Georgia,serif;font-weight:700}
+h1{margin-top:32px;font-size:clamp(32px,6vw,44px);line-height:1.15;text-wrap:balance}
+.lead{margin-top:10px;font-size:20px;color:var(--soft)}
+.form{margin-top:32px}
+/* Tally's page is a light one with no ground of its own: told so here, or the
+   browser paints white behind it on this dark page. */
+iframe{display:block;width:100%;border:0;color-scheme:light}
+.other{margin-top:16px;font-size:16px;color:var(--soft)}
+.log{margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+h2{font-size:26px;line-height:1.2;color:var(--gold)}
+.log p{margin-top:12px}
+dl{margin-top:20px;display:grid;gap:18px}
+dt{font-size:20px}
+code{display:block;margin-top:6px;padding:8px 12px;border:1px solid var(--line);border-radius:4px;font:15px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;user-select:all}
+footer{margin-top:64px;padding-bottom:32px;font-size:16px;color:var(--soft)}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header class="in">
+  <a href="/"><img src="media/logo.webp" alt="Agtuno, the home page" width="180" height="91"></a>
+</header>
+
+<main class="in">
+  <h1>Tell me what you think</h1>
+  <p class="lead">Four short questions. Skip any you like.</p>
+
+  <div class="form">
+    <iframe data-tally-src="https://tally.so/embed/5XL4Ld?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" title="The feedback form" height="900" loading="lazy"></iframe>
+    <p class="other">No form here? <a id="alone" href="https://tally.so/r/5XL4Ld">Open it on its own page</a>, or write to <a href="mailto:rods@agtuno.com">rods@agtuno.com</a>.</p>
+  </div>
+
+  <section class="log">
+    <h2>The game's log</h2>
+    <p>If the game crashed or something looked wrong, its log shows me what happened. It is a text file, <b>agtuno_log.txt</b>, that the game keeps on your computer. It is never sent unless you add it to the form.</p>
+    <p>It holds the game's version, when you played, the hands and choices of each run, and any error. It does not hold your name.</p>
+    <dl>
+      <div>
+        <dt>On Windows</dt>
+        <dd>Press the Windows key and R, paste this, press Enter:
+          <code>%APPDATA%\agtuno_demo</code></dd>
+      </div>
+      <div>
+        <dt>On a Mac</dt>
+        <dd>In Finder, choose Go, then Go to Folder, paste this, press Return:
+          <code>~/Library/Application Support/agtuno_demo</code></dd>
+      </div>
+      <div>
+        <dt>Not the demo?</dt>
+        <dd>The full game's folder is one of these:
+          <code>%APPDATA%\agtuno</code>
+          <code>~/Library/Application Support/agtuno</code></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="log">
+    <h2>Where your answers go</h2>
+    <p>To me, through Tally, the service that runs the form and stores what you send. If you leave an email address, I use it only to write back to you.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 Rods</span>
+    <span>Contact: <a href="mailto:rods@agtuno.com">rods@agtuno.com</a></span>
+  </div>
+</footer>
+
+<script>
+// The link to the form alone keeps the version too; the form in the page is
+// given this page's own by Tally's script.
+var version = new URLSearchParams(location.search).get("version");
+if (version) document.getElementById("alone").href += "?version=" + encodeURIComponent(version);
+</script>
+<script src="https://tally.so/widgets/embed.js" onload="Tally.loadEmbeds()" async></script>
+</body>
+</html>
