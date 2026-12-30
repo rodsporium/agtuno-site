@@ -11,8 +11,6 @@
 <!-- The address is in full here and in og:url: change both if the site moves (T240). -->
 <meta property="og:url" content="https://agtuno.com/">
 <meta property="og:image" content="https://agtuno.com/media/share.jpg">
-<!-- A draft: kept out of search engines until it is announced. -->
-<meta name="robots" content="noindex">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1c1a2c">
 <link rel="icon" href="media/icon.png">
@@ -31,6 +29,9 @@ a{color:inherit;text-underline-offset:4px}
 .btn,.soon{font-family:"Alegreya SC",Georgia,serif;font-weight:700}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 26px;border:2px solid var(--gold);border-radius:4px;background:var(--red);color:var(--bone);font-size:20px;text-decoration:none;cursor:pointer}
 .btn:hover{background:#bb2039}
+.demo p{margin:10px 0 24px;font-size:18px;color:var(--soft)}
+.demo~.btn{background:#1c1a2ccc}
+.demo~.btn:hover{background:#2f2b47}
 :focus-visible{outline:3px solid var(--bone);outline-offset:3px}
 
 .hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:center;isolation:isolate}
@@ -76,6 +77,10 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-betwee
     <h1><img src="media/logo.webp" alt="Agtuno" width="900" height="455"></h1>
     <p class="lead">Set three poker hands. Bring down the monster across the table.</p>
     <p class="soon">Coming to Steam</p>
+    <div class="demo">
+      <a class="btn" href="https://agtuno.itch.io/agtuno">Play the free demo</a>
+      <p>The first stage, on itch.io, for Windows and Mac</p>
+    </div>
     <a class="btn" href="#trailer">Watch the trailer</a>
   </div>
 </header>
